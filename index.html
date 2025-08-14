@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CRUD Application</h1>
+            <p>Manage your items with ease</p>
+        </header>
+
+        <main>
+            <section class="add-item">
+                <h2>Add New Item</h2>
+    <form id="add-item-form" onsubmit="return false;">
+                    <input type="text" id="name" placeholder="Item Name" required>
+                    <textarea id="description" placeholder="Description" required></textarea>
+                    <input type="number" id="price" placeholder="Price" step="0.01" required>
+                    <input type="text" id="category" placeholder="Category" required>
+                    <input type="number" id="quantity" placeholder="Quantity" required>
+                    <label>
+                        <input type="checkbox" id="inStock"> In Stock
+                    </label>
+                    <button type="submit">Add Item</button>
+                </form>
+            </section>
+
+            <section class="items-list">
+                <h2>Items List</h2>
+    <div id="items-container" style="display: none;">
+                    <p>Loading items...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 CRUD Application</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
